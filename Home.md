@@ -1,4 +1,3 @@
-# 479C Documentation
 This will be the documentation for VRC Team 479C. In this wiki we will detail what changes were made, designs discussed, prototyped, and what we did at and between competitions. 
 
 ## Competition Pages
